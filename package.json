@@ -1,0 +1,60 @@
+{
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "expo": "^54.0.25",
+    "expo-font": "^14.0.9",
+    "expo-constants": "^18.0.9",
+    "expo-linking": "~8.0.9",
+    "expo-router": "^5.1.4",
+    "expo-splash-screen": "~31.0.11",
+    "expo-status-bar": "~3.0.8",
+    "expo-updates": "~29.0.13",
+    "json5": "2.2.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-native": "0.77.1",
+    "react-native-dotenv": "^3.4.11",
+    "react-native-gesture-handler": "~2.29.1",
+    "react-native-reanimated": "~3.19.4",
+    "react-native-safe-area-context": "5.6.2",
+    "react-native-web": "~0.21.2",
+    "react-native-screens": "~4.18.0",
+    "xml2js": "0.6.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/plugin-proposal-export-namespace-from": "^7.18.9"
+  },
+  "resolutions": {
+    "metro": "^0.73.7",
+    "metro-resolver": "^0.73.7"
+  },
+  "overrides": {
+    "metro": "^0.73.7",
+    "metro-resolver": "^0.73.7"
+  },
+  "name": "jobs-react-native",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "author": "Sanidhya Kr. Verma",
+  "description": "The Next Generation Job Finder App using React Native",
+  "keywords": [
+    "reactjs",
+    "react",
+    "react-native",
+    "job-web-app",
+    "modern-ui/ux",
+    "js",
+    "javascript",
+    "html",
+    "css"
+  ]
+}
